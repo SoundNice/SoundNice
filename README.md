@@ -1,4 +1,14 @@
-## Hi there 👋
+:wave: Hi! I'm SoundNice.
+I'm currently learning <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white"/> :3
+
+❓ Pronouns: She/Her
+
+:heart: I love cats and playing games :D
+
+:zap: You Can find my FakeCrime profile in ![here](https://fakecrime.bio/SoundNice)
+
+📫 How to reach me: SoundNice@outlook.kr
+
 
 <!--
 **SoundNice/SoundNice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
