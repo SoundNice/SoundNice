@@ -5,7 +5,7 @@ I'm currently learning <img src="https://img.shields.io/badge/C++-00599C?style=f
 
 :heart: I love cats and playing games :D
 
-:zap: You Can find my FakeCrime profile in ![here](https://fakecrime.bio/SoundNice)
+:zap: My FakeCrime profile: https://fakecrime.bio/SoundNice
 
 📫 How to reach me: SoundNice@outlook.kr
 
